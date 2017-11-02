@@ -1,0 +1,1 @@
+Instruçoes sobre como montar a plataforma, passo a passo
