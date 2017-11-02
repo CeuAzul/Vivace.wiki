@@ -1,0 +1,1 @@
+Instruçoes sobre como imprimir em 3D as partes necessarias (cases e adaptadores).
